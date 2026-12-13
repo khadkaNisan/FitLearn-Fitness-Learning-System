@@ -1,0 +1,25 @@
+# Visual Studio user settings and caches
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+*.pdb
+
+# Generated local/publish files
+pp.xml
+publish/
+Publish/
+TestResults/
+*.log
+
+# Local SQL Server database files (keep .sql scripts)
+App_Data/*.mdf
+App_Data/*.ldf
+App_Data/*.ndf

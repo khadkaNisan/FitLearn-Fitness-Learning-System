@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<siteMap xmlns="http://schemas.microsoft.com/AspNet/SiteMap-File-1.0">
+  <siteMapNode url="~/Pages/Default.aspx" title="Home" description="FitLearn home">
+    <siteMapNode url="~/Pages/Exercises.aspx" title="Exercises" description="Exercise library">
+      <siteMapNode url="~/Pages/ExerciseDetails.aspx" title="Exercise Details" description="Exercise details" />
+    </siteMapNode>
+    <siteMapNode url="~/Pages/Learning.aspx" title="Learning" description="Learning modules">
+      <siteMapNode url="~/Pages/LearningModule.aspx" title="Module" description="Module details" />
+      <siteMapNode url="~/Pages/LessonDetails.aspx" title="Lesson" description="Lesson details" />
+    </siteMapNode>
+    <siteMapNode url="~/Pages/Contact.aspx" title="Contact" description="Contact and feedback" />
+    <siteMapNode url="~/Member/Dashboard.aspx" title="Dashboard" description="Member dashboard" />
+    <siteMapNode url="~/Member/WorkoutPlans.aspx" title="Workout Plans" description="Workout plans" />
+    <siteMapNode url="~/Member/WorkoutHistory.aspx" title="Workout History" description="Workout history" />
+    <siteMapNode url="~/Member/Progress.aspx" title="Progress" description="Progress" />
+    <siteMapNode url="~/Account/Profile.aspx" title="Profile" description="Profile" />
+  </siteMapNode>
+</siteMap>

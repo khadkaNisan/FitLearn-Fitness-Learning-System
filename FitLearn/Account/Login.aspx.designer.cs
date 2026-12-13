@@ -1,0 +1,10 @@
+namespace FitLearn.Account
+{
+    public partial class Login
+    {
+        protected global::System.Web.UI.WebControls.Literal litMsg;
+        protected global::System.Web.UI.WebControls.TextBox txtEmail;
+        protected global::System.Web.UI.WebControls.TextBox txtPassword;
+        protected global::System.Web.UI.WebControls.Button btnLogin;
+    }
+}
